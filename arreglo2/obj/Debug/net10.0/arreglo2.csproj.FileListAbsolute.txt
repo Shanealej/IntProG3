@@ -1,0 +1,14 @@
+C:\while\arreglo2\bin\Debug\net10.0\arreglo2.exe
+C:\while\arreglo2\bin\Debug\net10.0\arreglo2.deps.json
+C:\while\arreglo2\bin\Debug\net10.0\arreglo2.runtimeconfig.json
+C:\while\arreglo2\bin\Debug\net10.0\arreglo2.dll
+C:\while\arreglo2\bin\Debug\net10.0\arreglo2.pdb
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.AssemblyInfoInputs.cache
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.AssemblyInfo.cs
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.csproj.CoreCompileInputs.cache
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.dll
+C:\while\arreglo2\obj\Debug\net10.0\refint\arreglo2.dll
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.pdb
+C:\while\arreglo2\obj\Debug\net10.0\arreglo2.genruntimeconfig.cache
+C:\while\arreglo2\obj\Debug\net10.0\ref\arreglo2.dll
