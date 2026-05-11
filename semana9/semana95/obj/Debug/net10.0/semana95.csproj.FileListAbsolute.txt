@@ -1,0 +1,15 @@
+C:\while\semana9\semana95\bin\Debug\net10.0\semana95.exe
+C:\while\semana9\semana95\bin\Debug\net10.0\semana95.deps.json
+C:\while\semana9\semana95\bin\Debug\net10.0\semana95.runtimeconfig.json
+C:\while\semana9\semana95\bin\Debug\net10.0\semana95.dll
+C:\while\semana9\semana95\bin\Debug\net10.0\semana95.pdb
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.GeneratedMSBuildEditorConfig.editorconfig
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.AssemblyInfoInputs.cache
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.AssemblyInfo.cs
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.csproj.CoreCompileInputs.cache
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.sourcelink.json
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.dll
+C:\while\semana9\semana95\obj\Debug\net10.0\refint\semana95.dll
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.pdb
+C:\while\semana9\semana95\obj\Debug\net10.0\semana95.genruntimeconfig.cache
+C:\while\semana9\semana95\obj\Debug\net10.0\ref\semana95.dll
